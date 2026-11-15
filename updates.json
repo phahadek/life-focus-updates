@@ -1,1 +1,13 @@
-{"addons":{"life-focus@life-focus.local":{"updates":[]}}}
+{
+  "addons": {
+    "life-focus@life-focus.local": {
+      "updates": [
+        {
+          "version": "0.0.1",
+          "update_link": "http://10.0.0.192:7420/extension/life-focus-0.0.1.xpi",
+          "update_hash": "sha256:b650655cc6e3ce941c0b94f5718808fb4ef7345a3b918e5ca2a873d53223e2e2"
+        }
+      ]
+    }
+  }
+}
