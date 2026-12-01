@@ -91,6 +91,11 @@
           "version": "0.0.18",
           "update_link": "http://10.0.0.192:7420/extension/life-focus-0.0.18.xpi",
           "update_hash": "sha256:7209fe2f519366fa39c020e7f2e5bd7ad1a1b3cbe4f2b347c8d8b2ea43b5ec36"
+        },
+        {
+          "version": "0.0.19",
+          "update_link": "http://10.0.0.192:7420/extension/life-focus-0.0.19.xpi",
+          "update_hash": "sha256:a94f114f8eaf0793d2a38d8c5fe42432f188f762cd7339b56dbef6cb323272f6"
         }
       ]
     }
